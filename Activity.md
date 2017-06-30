@@ -1,6 +1,6 @@
 There are 13 activities including:
 * * **About Activity :** This activity displays image of college,title of fest and description of fest.
-                       ![About Activity](https://github.com/rishabh115/Odyssey2016/raw/screenshots/Screenshot_20170630-165545.png =200x400)
+                       ![About Activity](https://github.com/rishabh115/Odyssey2016/raw/screenshots/Screenshot_20170630-165545.png | width=100)
 * * **Main Activity  :** This activity is the initial activity aka splash activity.
                       ![Main Activity](https://github.com/rishabh115/Odyssey2016/raw/screenshots/Screenshot_20170630-164950.png)
 * * **Login Activity  :** Login and user verification is performed in this activity.
