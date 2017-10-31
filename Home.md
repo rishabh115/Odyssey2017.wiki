@@ -1,4 +1,4 @@
-Welcome to the Odyssey2016 wiki!<br>
+Welcome to the Odyssey2017 wiki!<br>
 This is a template for College fest Android app.
 <br>
 **Libraries used :**
